@@ -52,6 +52,8 @@ Page {
                 text: qsTr("No playlist selected")
                 hintText: qsTr("Swipe left to select a playlist")
             }
+
+            VerticalScrollDecorator {}
         }
     }
 }
