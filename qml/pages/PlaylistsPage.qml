@@ -53,7 +53,10 @@ Page {
 
             ViewPlaceholder {
                 enabled: listView.count <= 0
-                text: qsTr("Playlist is empty")
+                text: qsTr("No playlists")
+                hintText: qsTr("Pull down to add a playlist")
+                Component.onCompleted:
+                    qsTr("Playlist is empty") // keep the translation just in case
             }
         }
     }
