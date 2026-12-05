@@ -22,6 +22,9 @@ Dialog {
                 id: nameField
                 width: parent.width
                 placeholderText: qsTr("Name")
+                focus: true
+                EnterKey.iconSource: "image://theme/icon-m-enter-next"
+                EnterKey.onClicked: urlField.focus = true
             }
 
             TextField {
@@ -30,6 +33,9 @@ Dialog {
                 labelVisible: false
                 placeholderText: qsTr("URL")
                 inputMethodHints: Qt.ImhUrlCharactersOnly
+                EnterKey.iconSource: "image://theme/icon-m-enter-accept"
+                EnterKey.enabled: canAccept
+                EnterKey.onClicked: accept()
             }
         }
     }
