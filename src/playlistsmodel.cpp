@@ -13,8 +13,6 @@
 const QString PlaylistsModel::PLAYLISTS_PATH = "playlists";
 const int PlaylistsModel::VERSION = 0;
 
-// TODO: removing playlists
-
 PlaylistsModel::PlaylistsModel(QObject *parent) : QAbstractListModel(parent) {
     this->playlistsPath = QStandardPaths::writableLocation(QStandardPaths::DataLocation) + QDir::separator() + PLAYLISTS_PATH + QDir::separator();
     QDir().mkpath(this->playlistsPath);
