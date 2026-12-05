@@ -30,12 +30,20 @@
         <source>URL</source>
         <translation>Адрес</translation>
     </message>
+    <message>
+        <source>Add a local playlist</source>
+        <translation>Добавить локальный плейлист</translation>
+    </message>
+    <message>
+        <source>Choose a playlist</source>
+        <translation>Выберите плейлист</translation>
+    </message>
 </context>
 <context>
     <name>ChannelsPage</name>
     <message>
         <source>Channels</source>
-        <translation>Канал</translation>
+        <translation>Каналы</translation>
     </message>
     <message>
         <source>No playlist selected</source>
@@ -281,6 +289,14 @@
     <message>
         <source>Playlist is empty</source>
         <translation>Плейлист пуст</translation>
+    </message>
+    <message>
+        <source>No playlists</source>
+        <translation>Нет плейлистов</translation>
+    </message>
+    <message>
+        <source>Pull down to add a playlist</source>
+        <translation>Потяните вниз, чтобы добавить плейлист</translation>
     </message>
 </context>
 <context>

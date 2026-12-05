@@ -30,6 +30,14 @@
         <source>URL</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Add a local playlist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose a playlist</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ChannelsPage</name>
@@ -278,6 +286,14 @@
         <source>About</source>
         <comment>About the app</comment>
         <translation type="unfinished">About</translation>
+    </message>
+    <message>
+        <source>No playlists</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pull down to add a playlist</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
