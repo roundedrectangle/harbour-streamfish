@@ -37,8 +37,8 @@ signals:
 private:
     QString playlistsPath();
 
-    bool isLoaded;
-    int count;
+    bool isLoaded = false;
+    int count = 0;
     QList<M3UChannel*> channels;
     QString name;
     QString fileName;
